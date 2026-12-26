@@ -1,4 +1,4 @@
-# 🧠 FinZen AI - Personal Financial Advisor
+#  FinZen AI - Personal Financial Advisor
 
 **AI-Powered Financial Analytics & Advisor for Gen-Z**
 
@@ -171,4 +171,4 @@ For questions or issues:
 
 ---
 
-**Made with ❤️ for financial wellness and AI-powered insights**
+**Made for financial wellness and AI-powered insights**
